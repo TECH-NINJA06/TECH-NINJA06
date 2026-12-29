@@ -1,102 +1,77 @@
-# 🚀 Harsh Telang
-**AI Systems & Software Engineer**  
-*Architecting autonomous multi-agent systems, LLM orchestration layers, and scalable systems.*
+# Hi, I'm Harsh 👋
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harsh-telang-226a70265)
-[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/HarshTelang06)
+I teach AI agents to lie, then build the systems that catch them.
+
+Final-year Computer Engineering student at Goa College of Engineering. I write Python, Rust and TypeScript, and yes, I live in Goa. No, I'm not at the beach. The Rust compiler won't let me leave.
+
+**Graduating June 2027 and open to AI, backend and systems roles.**
+
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?logo=vercel&logoColor=white)](https://harshtelangdev.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2)](https://www.linkedin.com/in/harshtelang/)
+[![X](https://img.shields.io/badge/X-000000?logo=x&logoColor=white)](https://x.com/HarshTelang06)
+
+## 🤖 Agents I've let loose
+
+### 🔪 [Whodunit](https://github.com/TECH-NINJA06/Whodunit)
+There's been a murder, and every suspect is an AI that lies to your face and keeps its story straight. Every case is proven solvable before you play it, so if you accuse the wrong person, that's on you.<br/>
+`Python` `LangGraph` `FastAPI` `Next.js`
+
+### 🐉 [Agentcraft](https://github.com/TECH-NINJA06/Agentcraft)
+AI agents race to kill the Ender Dragon in one shared Minecraft world. No humans allowed. A referee plugin logs everything, because I don't trust them either.<br/>
+`Python` `Java` `Next.js` `Redis` `PostgreSQL` `Docker`
+
+### 💊 [ArogyaYaan](https://github.com/TECH-NINJA06/ArogyaYaan---MumbaiHacks)
+The responsible one. Agents that predict medicine shortages and suggest what to restock. Team project for Mumbai Hacks.<br/>
+`Python` `LangGraph` `LangChain`
+
+## 🦀 Things I built because "how hard can it be?"
+
+### 🎬 [Tessera](https://github.com/TECH-NINJA06/Tessera)
+A video platform that never keeps your video. Everything stays in your own S3 bucket, Google Drive or NAS. Turned out: quite hard.<br/>
+`Rust` `FFmpeg` `Temporal` `PostgreSQL`
+
+### 🐙 [OctoBlock](https://github.com/TECH-NINJA06/OctoBlock)
+What if a GitHub repo was your database? Nobody asked, but now it has SQL, transactions, branches and time travel.<br/>
+`Rust` `SQLite` `Git`
+
+### 🔴 [HiRISE-CNN](https://github.com/TECH-NINJA06/HiRise-CNN)
+A neural network, written from scratch, that looks at photos of Mars and says "crater". For a while it answered "other" to everything. That wasn't laziness, it was a GPU bug in the library, and I hunted it down.<br/>
+`Rust` `candle` `CUDA`
+
+## 🏆 Hackathons, a.k.a. competitive sleep loss
+
+| | Where | What |
+|---|---|---|
+| 🥇 | Schema Summit | CampusNest, an AI placement platform |
+| 🥈 | Secure AI Hackathon, BITS Goa | [Project Chimera](https://github.com/TECH-NINJA06/Chimera), a multi-agent security testing project |
+| 🥉 | Pixathon, NIT Goa | An autonomous agent system built with uAgents |
+| 🥉 | Techyothon, AITD Goa | Computer vision for a smart campus |
+| 🎟️ | National finalist, three times | Mumbai Hacks, Level Supermind, IIT Bombay Techfest 2025 |
+
+## 📜 Real commit messages from my repos
+
+```text
+feat: Dormammu I've cm to bargain
+Domain Expansion: Hakuna Matata
+feat: Bring me Thanos
+Swalalala
+Bored of using copilot to get commit messages so bear with me pls :)
+```
+
+The code is better documented than this. Mostly.
+
+<details>
+<summary><b>🧰 The toolbox</b> (recruiters, this one's for you)</summary>
+<br/>
+
+**Languages:** Python, Rust, TypeScript, JavaScript, Go, Java, C++, SQL<br/>
+**AI:** LangGraph, LangChain, RAG, LiteLLM, Ollama, agent evals, PyTorch, TensorFlow<br/>
+**Backend:** FastAPI, axum, Tokio, Node.js, WebSockets<br/>
+**Frontend:** Next.js, React<br/>
+**Data and infra:** PostgreSQL, Redis, MongoDB, SQLite, Docker, Linux
+
+</details>
 
 ---
 
-### 🏆 Key Milestones & Engineering Wins
-* 🥈 **2nd Place — BITS Secure AI & Systems Hackathon:** Built **Project Chimera**, an autonomous multi-agent red-teaming framework using LangGraph.
-* 🥇 **1st Place — Schema Summit:** Designed and shipped **CampusNest**, a smart placement management platform.
-* 🥉 **3rd Place — Pixathon (NIT Goa):** Engineered an autonomous agent infrastructure for real-time task orchestration.
-
----
-
-## 🛠️ Tech Stack & Capabilities
-
-### 🧠 AI, ML & Agentic Systems
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![LangChain](https://img.shields.io/badge/LangChain-16A34A?style=for-the-badge&logo=chainlink&logoColor=white)
-![AI Agents](https://img.shields.io/badge/AI_Agents-F97316?style=for-the-badge&logo=robotframework&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-0EA5E9?style=for-the-badge&logo=databricks&logoColor=white)
-![LLMs](https://img.shields.io/badge/LLMs-6366F1?style=for-the-badge&logo=openai&logoColor=white)
-![Generative AI](https://img.shields.io/badge/Generative_AI-8B5CF6?style=for-the-badge&logo=openai&logoColor=white)
-![Ollama](https://img.shields.io/badge/ollama-%23000000.svg?style=for-the-badge&logo=ollama&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white)
-
-### ⚙️ Backend, APIs & Distributed Systems
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka)
-![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101)
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
-![Bun](https://img.shields.io/badge/Bun-%23000000.svg?style=for-the-badge&logo=bun&logoColor=white)
-![Turborepo](https://img.shields.io/badge/turborepo-%23EF4444.svg?style=for-the-badge&logo=turborepo&logoColor=white)
-![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)
-![PNPM](https://img.shields.io/badge/pnpm-%234a4a4a.svg?style=for-the-badge&logo=pnpm&logoColor=f69220)
-![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
-### 🗄️ Databases, Cloud & DevOps
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34)
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-![ApacheCassandra](https://img.shields.io/badge/cassandra-%231287B1.svg?style=for-the-badge&logo=apache-cassandra&logoColor=white)
-![Appwrite](https://img.shields.io/badge/Appwrite-%23FD366E.svg?style=for-the-badge&logo=appwrite&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-
-### 🖥️ Frontend & Mobile
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Shadcn/ui](https://img.shields.io/badge/shadcn/ui-%23000000?style=for-the-badge&logo=shadcnui&logoColor=white)
-![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
-![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white)
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Strapi](https://img.shields.io/badge/strapi-%232E7EEA.svg?style=for-the-badge&logo=strapi&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-
-### 💻 Core Languages
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
-![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
-
----
-
-## 📌 Featured Projects & Architectures
-
-* **[Project Chimera](https://github.com/TECH-NINJA06/Chimera)** — Autonomous Multi-Agent Offensive Security Framework built with Python and LangGraph. Utilizes supervisor-worker delegation to perform red-teaming and vulnerability assessment. *(2nd Place @ BITS Secure AI)*
-* **[Aarogyaan](https://github.com/TECH-NINJA06/ArogyaYaan---MumbaiHacks)** — Agent-to-Agent (A2A) healthcare logistics and inventory management system orchestrating state transitions and tool delegation.
-
----
-
-## 📊 GitHub Metrics
-![](https://github-readme-streak-stats.herokuapp.com/?user=TECH-NINJA06&theme=synthwave&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=TECH-NINJA06&theme=synthwave&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+Got a weird idea, a hard problem or a job? [Say hi](https://www.linkedin.com/in/harshtelang/). If you've got an alibi, bring that too.
